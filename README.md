@@ -15,10 +15,6 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-141_backend_%C2%B7_51_frontend-2EA043)
 
-<img src="screenshots/public-support.png" alt="BrightCart Customer Support form" width="80%">
-
-*Customer support form: a customer sends a query without a login.*
-
 </div>
 
 ---
