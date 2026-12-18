@@ -1,0 +1,325 @@
+ticket_id,subject,body,category,priority
+T2595,How does price match work?,I found phone charger cheaper on another website. Do you offer a price match for order BC-60246? Whenever you get time.,general,low
+T2610,Press enquiry about BrightCart,I am a journalist and want to write about BrightCart. Who is the right person to talk to? Just want to know before I order.,general,low
+T1463,App does not open on my Android phone after update,"Dear support team, after installing the new BrightCart update on my Android phone, the app stops responding at the splash screen and closes. Waiting for your reply. The issue is still pending and blocking me.",technical,high
+T1527,Robot vacuum keeps spinning in one place,My smart bulb keeps turning in the same spot and does not clean the room. It also beeps three times and stops. My order is still stuck and not moving.,technical,high
+T2530,Cleaning and care tips for wireless earbuds,How should I clean and store wireless earbuds to keep it in good condition? I only want to know how this works.,general,low
+T1629,"Email has a typo, cannot verify account",I signed up with an email address that has a spelling mistake. The verification email never reaches me. Please correct my email. Thanks.,account,medium
+T2441,Warranty question for laptop stand,How long is the warranty on laptop stand? Also tell me what BrightCart Care covers. Waiting for your reply.,general,low
+T1770,Need to update date of birth in my profile,My date of birth in the profile is wrong and the field is locked. Please change it for birthday offers. Kindly look into this. I only want to know how this works.,account,low
+T1368,Tracking page shows blank screen,"Hey, the tracking page for order BC-41370 opens but shows a blank screen. Please check where my robot vacuum is. Please look into this.",technical,medium
+T1258,Cashback not credited to wallet,"The offer said 5% cashback to wallet on order BC-14910, but my wallet still shows the old balance after 6 days. Please check and let me know.",billing,medium
+T2348,Cable missing from the box,"Hello support, order BC-50871 arrived without the charging cable that should be in the action camera box. Please send the missing accessory. Thanks. Can you help with this?",returns,medium
+T2596,Want to cancel BrightCart Plus,I want to cancel my BrightCart Plus auto-renewal. Please tell me the steps. Just curious and planning to buy.,general,low
+T1326,Live chat window does not open on the website,The chat icon on the website opens an empty grey window and never loads the chat. I tried two browsers. Kindly look into this.,technical,low
+T1387,Product photos are blurred and will not zoom,The images on the power bank page are very blurred and the zoom button does not work.,technical,low
+T1217,Wallet cashback not received,"I was promised 5% wallet cashback on order BC-68341 of Rs. 3,999. It has been 7 days and the cashback is missing. Can you help with this?",billing,medium
+T1575,Not able to update my phone number,"Hi team, i changed my mobile number and cannot update it in Account Settings. The OTP goes to the old number. Please help. My order is still stuck and not moving.",account,high
+T2278,Refund amount is less than I paid,I paid Rs. 799 for order BC-41340 but the refund credited to my account is lower. Please check the refund amount. It has been 3 days and it is still not fixed.,returns,high
+T1166,Debit card rejected on the payment page,"My debit card is rejected on the payment page for order BC-79806 6 times, but the same card works on other sites. Please help. My order is still stuck and not moving.",billing,high
+T1396,Bluetooth pairing problem with mechanical keyboard,My phone cannot find mechanical keyboard in Bluetooth settings. I tried restarting but pairing fails. Order BC-14073. Please reply soon. Please check and reply.,technical,medium
+T1434,Screen goes white when I open a product on Safari,On Safari the product page for fitness band turns fully white and nothing loads. It works in other browsers. Kindly look into this request.,technical,medium
+T1857,Need delivery by Saturday for a birthday gift,Order BC-39697 is a birthday gift for Saturday. Can you make sure it arrives before Saturday evening?,shipping,medium
+T1640,Profile name is wrong,My name is spelled wrong in my profile. How can I correct it? Order BC-95950. Kindly look into this.,account,low
+T1176,Need GSTIN added to my invoice,"I forgot to add my company GSTIN while placing order BC-47627. Can you add it and reissue the tax invoice? No pressure, just a question.",billing,low
+T1675,Change my name after marriage on my account,My surname changed after marriage. How do I update the name on my account and on future invoices? Just curious and planning to buy.,account,low
+T1573,Need to change my registered email,I want to change my login email to my new email address. I no longer use the old one. Please tell me the steps. Kindly look into this request.,account,medium
+T2444,Bulk order enquiry,I need 25 units of action camera for my company. Please share a quote and GST invoice details.,general,medium
+T2334,"Box was empty, nothing inside","Hi, the parcel for order BC-51652 arrived sealed but there is nothing inside the box. Please refund or resend my power bank urgently.",returns,urgent
+T1736,Unable to add a new delivery address,"Hi team, the Add Address button in my account is greyed out and my new flat address is not saved. Please help me update it. Kindly look into this request.",account,medium
+T2450,Do you sell in stores?,Do you have any physical stores in Mumbai? I want to see power bank before buying. Whenever you get time.,general,low
+T2531,Warranty question for fitness band,How long is the warranty on fitness band? Also tell me what BrightCart Care covers.,general,low
+T1639,How to enable two step verification,Please tell me how to enable two step verification in Account Settings for better security. Whenever you get time.,account,low
+T2036,Order marked delivered but nothing arrived,"The tracking for order BC-85882 says delivered yesterday, but no parcel came to my house and there is no photo missing.",shipping,urgent
+T2468,"Gift card expired, can it be reissued?","My BrightCart gift card expired last month with Rs. 500 unused. Can the amount be reissued? Waiting for your reply. No hurry, just asking.",general,low
+T1188,Refund of extra charge not received,"I was charged Rs. 3,999 for order BC-71474 even though the bill was lower. You agreed to refund the extra amount 7 days ago but it has not come. The issue is still pending and blocking me.",billing,high
+T2130,Return pickup address needs to be changed,The pickup for my return of order BC-10206 is scheduled at my old address. Can I change it to my current address? Please check and let me know.,returns,medium
+T2343,Wrong item in exchange parcel,"I sent action camera for exchange from order BC-45377, but the replacement parcel has a phone charger inside. Waiting for your reply.",returns,high
+T1713,Suspicious login email from another city,I received an email about a login from another city that was not me. Please lock the account and check for changes. Kindly look into this. I need this fixed right away.,account,urgent
+T2338,Refund amount is less than I paid,"Dear support team, i paid Rs. 3,999 for order BC-46002 but the refund credited to my account is lower. Please check the refund amount. This has failed again and again.",returns,high
+T2488,When will wireless earbuds be back in stock?,The wireless earbuds page says out of stock. When will it be available again?,general,low
+T1683,Suspicious login email from another city,I received an email about a login from another city that was not me. Please lock the account and check for changes. Kindly look into this.,account,urgent
+T2202,Return pickup not scheduled,I raised a return for robot vacuum from order BC-90678 4 days ago but the pickup has not been scheduled. Please help. Thanks. It has been 4 days and it is still not fixed.,returns,high
+T2238,Personal care item return rejected,"Dear support team, my return for order BC-22280 was rejected saying personal care items cannot be returned. The item is defective. Please help. Please reply soon.",returns,medium
+T2074,Tracking number not working on courier site,The courier tracking number for order BC-50051 shows no record on their website. Please share the correct tracking number. Please check and let me know.,shipping,medium
+T2225,Need refund back to the gift card used,"Hi, i paid for order BC-68783 using a BrightCart gift card. Please send the refund of Rs. 799 back to the same gift card.",returns,medium
+T2077,Courier left the parcel at the gate without calling,"Hi, the courier left my parcel for order BC-89036 at the gate and did not call me. Luckily I found it, but please instruct them. Kindly look into this. Please look into this.",shipping,medium
+T1720,"Account deactivated by mistake, please reactivate",My account was deactivated by mistake after a failed login. Please reactivate it so I can see my orders. The issue is still pending and blocking me.,account,high
+T1954,Tracking number not working on courier site,"Hi team, the courier tracking number for order BC-13514 shows no record on their website. Please share the correct tracking number. Kindly look into this request.",shipping,medium
+T1762,Login with new phone,I switched to a new phone and now I cannot log in because the OTP goes to my old number. Please help. Kindly look into this. Please check and reply.,account,medium
+T2133,Wrong item in exchange parcel,"I sent smart bulb for exchange from order BC-67767, but the replacement parcel has a phone charger inside. The issue is still pending and blocking me.",returns,high
+T1438,Power bank is not charging my phone,"Hey, my fitness band shows four lights but it does not charge my phone at all. I tried two different cables. Please check and let me know.",technical,medium
+T1933,Package delivered to wrong house,Tracking says order BC-76681 was delivered but I never got it. The photo shows another house. Please help urgently. Thanks. Please act on this immediately.,shipping,urgent
+T1787,Two step verification not working,"Hello, i turned on two step verification but I do not get the OTP on my authenticator app. Please help me turn it off. Kindly look into this. Can you help with this?",account,medium
+T2365,Is phone charger compatible with iPhone?,"Hello support, before I buy phone charger, can you confirm it works with iPhone 15 and the latest iOS? Thanks, no rush.",general,low
+T2562,Question about BrightCart Plus,"Dear support team, what are the benefits of BrightCart Plus membership and how much does it cost per year? Kindly look into this.",general,low
+T1008,Refund of extra charge not received,"I was charged Rs. 2,499 for order BC-37460 even though the bill was lower. You agreed to refund the extra amount 7 days ago but it has not come. I have waited 7 days with no result.",billing,high
+T2525,Bulk gifting order for 40 employees,Our company wants to gift fitness band to 40 employees. Can you handle bulk gifting with individual addresses? Can you help with this?,general,medium
+T2173,Received damaged tablet cover,My order BC-61615 arrived today and the tablet cover is cracked. I have photos. I want a replacement urgently.,returns,urgent
+T2427,Do you offer a student discount?,"I am a college student. Does BrightCart give any student discount or education pricing? Thanks, no rush.",general,low
+T1684,"Old SIM is lost, cannot get login OTP","Hello support, i lost my phone and the old SIM. I cannot receive the OTP to log in to my account. What can I do to verify myself? I already contacted you 7 days ago and nothing happened.",account,high
+T2212,Returned item not picked up again,"Hello, the pickup person did not arrive on the scheduled day for order BC-34492 return. Please reschedule the pickup. Please check and let me know.",returns,medium
+T2101,Received mechanical keyboard with a scratch,"Hey, the mechanical keyboard in order BC-11570 has a long scratch on the front. I opened the box today. Please exchange it. Can you help with this?",returns,medium
+T1915,Courier asked for OTP at delivery but I did not get it,"The delivery person says he needs an OTP to hand over order BC-27499, but I never received any OTP message. Thanks in advance. Please check and let me know.",shipping,medium
+T1714,"Old SIM is lost, cannot get login OTP",I lost my phone and the old SIM. I cannot receive the OTP to log in to my account. What can I do to verify myself?,account,high
+T2321,I want to return power bank,I received power bank from order BC-25362 and it does not match the description. I want to return it within the 7 day window. Kindly look into this request.,returns,medium
+T1084,Money left my account but the order was not placed,"I paid Rs. 8,999 for smart bulb on the app. The money was deducted from my account, but the cart still shows the item and no order exists. Please help. This problem is still not resolved.",billing,high
+T2550,Press enquiry about BrightCart,"I am a journalist and want to write about BrightCart. Who is the right person to talk to? Please reply soon. No pressure, just a question.",general,low
+T2283,Wrong item in exchange parcel,"I sent smart watch for exchange from order BC-58979, but the replacement parcel has a phone charger inside.",returns,high
+T1150,Request for refund of duplicate payment,"By mistake I paid twice for order BC-59925 and both payments of Rs. 2,499 went through. Please refund the duplicate payment quickly.",billing,high
+T1569,"Email has a typo, cannot verify account","Dear support team, i signed up with an email address that has a spelling mistake. The verification email never reaches me. Please correct my email. Waiting for your reply. Please check and let me know.",account,medium
+T2145,How do I start a return?,"I want to return wireless earbuds from order BC-76143. What is the process and how many days do I have? Please reply soon. Thanks, no rush.",returns,low
+T1491,Product firmware update failed,"Hey, mechanical keyboard from order BC-22483 failed its firmware update and now shows a red light. I need help urgently. This cannot wait, please fix it now.",technical,urgent
+T2397,Do you offer a student discount?,I am a college student. Does BrightCart give any student discount or education pricing?,general,low
+T2234,Refund still not credited after 3 days,"My return for order BC-56593 was picked up 3 days ago but the refund of Rs. 2,499 is still not credited. Please check.",returns,high
+T1201,Promo code applied but discount missing on bill,"Checkout accepted promo code FEST10 on order BC-56805, but the invoice shows the full amount Rs. 3,999 with no discount. Please correct the bill.",billing,medium
+T1850,Parcel returned to warehouse,The courier returned my parcel for order BC-92317 without contacting me. Please resend it or refund the amount.,shipping,high
+T1309,App is very slow after update,After the latest update the BrightCart app is very slow and freezes on the orders page. Please fix this soon. Please help.,technical,low
+T1670,Profile name is wrong,My name is spelled wrong in my profile. How can I correct it? Order BC-12408. Thanks in advance.,account,low
+T1890,Courier needs my new phone number for delivery,The courier cannot reach me on the old number for order BC-91863. Please share my new contact number with the delivery team. Waiting for your reply. Kindly look into this request.,shipping,medium
+T1535,App shows old order status even after refresh,The app still shows my order BC-94926 as Processing even after I refresh. The website shows the correct status. Just curious and planning to buy.,technical,low
+T2010,Courier needs my new phone number for delivery,The courier cannot reach me on the old number for order BC-12440. Please share my new contact number with the delivery team. Kindly look into this request.,shipping,medium
+T1579,How to enable two step verification,Please tell me how to enable two step verification in Account Settings for better security.,account,low
+T1407,Robot vacuum keeps spinning in one place,My tablet cover keeps turning in the same spot and does not clean the room. It also beeps three times and stops. Kindly look into this. I have waited 10 days with no result.,technical,high
+T1125,Need GST invoice for order BC-42780,"Please send me a GST invoice for my company for order BC-42780 with the GSTIN I entered at checkout. Thanks, no rush.",billing,low
+T1103,Coupon SAVE20 shows expired but the offer is live,"Hi, i am trying to use coupon SAVE20 on power bank. The banner says the offer is live but checkout says the code has expired. Please fix the coupon. Thanks, no rush.",billing,low
+T1278,Tracking page shows blank screen,"Hello support, the tracking page for order BC-90599 opens but shows a blank screen. Please check where my wireless earbuds is. Please look into this.",technical,medium
+T1450,Tracking link in email opens an error page,The Track Order link in the email for order BC-58819 opens an error page. Please fix the tracking link. Can you help with this?,technical,medium
+T2476,Want to cancel BrightCart Plus,I want to cancel my BrightCart Plus auto-renewal. Please tell me the steps. I only want to know how this works.,general,low
+T1996,International shipping available?,Do you deliver to Dubai? I want to order robot vacuum and send it to my family there. Kindly look into this. I only want to know how this works.,shipping,low
+T2243,Received a different product than I ordered,I ordered smart watch in order BC-11231 but the box contains a tablet cover. Please arrange a return and send the right item. Please reply soon.,returns,high
+T1406,Smart watch shows wrong time and step count,"The time on my robot vacuum is off by 3 hours and the step count jumps to 40,000 even when I sit all day. Thanks. Please check and reply.",technical,medium
+T1349,Fitness band screen is frozen,The screen of my mechanical keyboard is frozen on the clock face and no button works. Long pressing the side button does nothing. Thanks. Can you help with this?,technical,medium
+T2197,"Exchange size not available, want refund",The exchange size for smart bulb from order BC-79220 is out of stock. I would like a refund instead. Please help. Can you help with this?,returns,medium
+T1603,Need to change my registered email,I want to change my login email to my new email address. I no longer use the old one. Please tell me the steps. Thanks. Can you help with this?,account,medium
+T1524,Screen goes white when I open a product on Safari,On Safari the product page for smart bulb turns fully white and nothing loads. It works in other browsers. Kindly look into this request.,technical,medium
+T2161,Received mechanical keyboard with a scratch,The mechanical keyboard in order BC-61296 has a long scratch on the front. I opened the box today. Please exchange it. Please help.,returns,medium
+T2268,Personal care item return rejected,My return for order BC-59868 was rejected saying personal care items cannot be returned. The item is defective. Please help. Please look into this.,returns,medium
+T1276,Bluetooth pairing problem with wireless earbuds,My phone cannot find wireless earbuds in Bluetooth settings. I tried restarting but pairing fails. Order BC-10455. Please check and reply.,technical,medium
+T1679,Email verification link expired,"Hey, the verification link you sent to my email has expired. Please send a new link so I can verify my account. Please check and let me know.",account,medium
+T2388,Product manual request,"Please send me the user manual for smart watch that I purchased in order BC-25035. No hurry, just asking.",general,low
+T1619,Email verification link expired,"Hello support, the verification link you sent to my email has expired. Please send a new link so I can verify my account. Please check and reply.",account,medium
+T2272,Returned item not picked up again,The pickup person did not arrive on the scheduled day for order BC-47015 return. Please reschedule the pickup.,returns,medium
+T1501,Keyboard keys are not working properly,Some keys on my laptop stand do not register presses and the space bar repeats letters on its own. Please check and reply.,technical,medium
+T2402,Request for donation for a college event,"Dear support team, we are organising a college tech event and would like BrightCart to sponsor a prize. How do we apply?",general,low
+T1554,Password reset email never arrives,"I click Forgot Password and the page says email sent, but no reset email arrives in my inbox or spam folder. I cannot log in.",account,high
+T1065,Need GST invoice for order BC-18418,"Please send me a GST invoice for my company for order BC-18418 with the GSTIN I entered at checkout. Thanks, no rush.",billing,low
+T1122,Charged twice for phone charger,"Hello support, i paid Rs. 1,299 with my card for phone charger and the amount was deducted two times. Order BC-64008. Please help urgently. Urgent: please respond today.",billing,urgent
+T2200,Received a used item instead of a new one,"Hey, the fitness band in order BC-73324 has fingerprints and a used screen guard. I paid for a new item. Please replace or refund it. The issue is still pending and blocking me.",returns,high
+T1412,QR code on the product box will not scan in the app,The BrightCart app cannot scan the QR code inside the wireless earbuds box. The camera opens but nothing gets detected.,technical,low
+T2461,How can I contact customer care by phone?,"Hey, what is the customer care phone number and what are the working hours?",general,low
+T1135,GST invoice has the wrong company name,"Dear support team, the GST invoice for order BC-52992 has my old company name and wrong GSTIN. Please correct it and send a new invoice.",billing,medium
+T1966,International shipping available?,"Do you deliver to Dubai? I want to order smart bulb and send it to my family there. No hurry, just asking.",shipping,low
+T2561,Warranty question for smart watch,How long is the warranty on smart watch? Also tell me what BrightCart Care covers. Just curious and planning to buy.,general,low
+T1620,Need to update date of birth in my profile,My date of birth in the profile is wrong and the field is locked. Please change it for birthday offers. Just want to know before I order.,account,low
+T1458,Tracking page shows blank screen,The tracking page for order BC-29651 opens but shows a blank screen. Please check where my tablet cover is. Can you help with this?,technical,medium
+T1175,Coupon works on website but not in app,"Hi, promo code WELCOME50 works on the website but the app says coupon not valid for wireless earbuds worth Rs. 3,999. Please help me use it. No pressure, just a question.",billing,low
+T1861,Do you deliver on Sundays?,"Hello support, my order BC-46356 is scheduled for Sunday. Do your delivery partners work on Sundays? Just curious and planning to buy.",shipping,low
+T1228,Cashback not credited to wallet,"The offer said 5% cashback to wallet on order BC-94136, but my wallet still shows the old balance after 3 days. Please look into this.",billing,medium
+T1867,Courier left the parcel at the gate without calling,"The courier left my parcel for order BC-69892 at the gate and did not call me. Luckily I found it, but please instruct them. Can you help with this?",shipping,medium
+T1924,Tracking number not working on courier site,"Hi team, the courier tracking number for order BC-22488 shows no record on their website. Please share the correct tracking number. Kindly look into this request.",shipping,medium
+T2111,I want to return power bank,I received power bank from order BC-78350 and it does not match the description. I want to return it within the 7 day window. Please reply soon. Please check and reply.,returns,medium
+T1354,Checkout button does nothing when clicked,On the checkout page the Place Order button does nothing when I tap it. No error and no order is created. Thanks. This has failed again and again.,technical,high
+T1086,Need GSTIN added to my invoice,"Hi team, i forgot to add my company GSTIN while placing order BC-45509. Can you add it and reissue the tax invoice? Thanks. I only want to know how this works.",billing,low
+T2233,Received damaged smart watch,"Hello support, my order BC-52540 arrived today and the smart watch is cracked. I have photos. I want a replacement urgently. This is urgent, please help now.",returns,urgent
+T1651,OTP goes to my old phone number,My login OTP still goes to my old phone number which I lost. I cannot log in to change it. Please help urgently.,account,high
+T2079,Order shows delivered before the delivery date,"The tracking for order BC-14202 says delivered, but the delivery date is tomorrow and I have not received anything. Please check and reply.",shipping,medium
+T2166,"Damaged item, I want a refund not a replacement",My smart watch from order BC-17383 arrived broken. I do not want a replacement. Please give me a full refund. Waiting for your reply. I have waited 5 days with no result.,returns,high
+T1350,Website shows 404 page for my order history,"Hey, when I click My Orders on the website, it opens a 404 not found page. I cannot see order BC-42447. Kindly look into this. Please look into this.",technical,medium
+T1768,Saved addresses show someone else's address,My saved addresses list has a house in another city that I never added. Please remove it and secure my login. Please resolve this urgently.,account,urgent
+T2184,"Box was empty, nothing inside",The parcel for order BC-93909 arrived sealed but there is nothing inside the box. Please refund or resend my smart watch urgently. Please help. Please act on this immediately.,returns,urgent
+T1238,Card charged in a foreign currency,My card statement shows the charge for order BC-61629 in USD instead of rupees. Why was I charged in another currency? Kindly look into this request.,billing,medium
+T1923,Order shipped to my old address after I moved,I updated my address but order BC-62108 was still sent to my old flat. Please redirect it to my new address. Please resolve this soon.,shipping,high
+T1910,Parcel returned to warehouse,"Hi team, the courier returned my parcel for order BC-53610 without contacting me. Please resend it or refund the amount. I need a quick solution.",shipping,high
+T1142,Invoice shows extra delivery fee,"Order BC-16629 shows free delivery on the product page, but the invoice adds a delivery fee of Rs. 99. Please remove the extra charge. Please help. Please check and reply.",billing,medium
+T2064,Please deliver to a different address before dispatch,Order BC-56081 is not shipped yet. I moved to a new flat. Can you send it to my new address instead? Please reply soon. My order is still stuck and not moving.,shipping,high
+T1493,App does not open on my Android phone after update,"Hello, after installing the new BrightCart update on my Android phone, the app stops responding at the splash screen and closes. Please help. My order is still stuck and not moving.",technical,high
+T2037,Need delivery by Saturday for a birthday gift,Order BC-18523 is a birthday gift for Saturday. Can you make sure it arrives before Saturday evening? Kindly look into this. Please look into this.,shipping,medium
+T2560,Cleaning and care tips for mechanical keyboard,"How should I clean and store mechanical keyboard to keep it in good condition? Thanks, no rush.",general,low
+T2291,I want to return mechanical keyboard,I received mechanical keyboard from order BC-99610 and it does not match the description. I want to return it within the 7 day window. Please look into this.,returns,medium
+T1026,Need GSTIN added to my invoice,I forgot to add my company GSTIN while placing order BC-17100. Can you add it and reissue the tax invoice? Whenever you get time.,billing,low
+T1496,Smart watch shows wrong time and step count,"The time on my wireless earbuds is off by 3 hours and the step count jumps to 40,000 even when I sit all day. Kindly look into this request.",technical,medium
+T1105,GST invoice has the wrong company name,"Hello support, the GST invoice for order BC-10150 has my old company name and wrong GSTIN. Please correct it and send a new invoice.",billing,medium
+T1801,OTP goes to my old phone number,My login OTP still goes to my old phone number which I lost. I cannot log in to change it. Please help urgently. Waiting for your reply. It has been 7 days and it is still not fixed.,account,high
+T1803,Suspicious login email from another city,I received an email about a login from another city that was not me. Please lock the account and check for changes.,account,urgent
+T1445,App shows old order status even after refresh,The app still shows my order BC-45313 as Processing even after I refresh. The website shows the correct status. Please help.,technical,low
+T2456,Partnership or reseller enquiry,Our shop wants to become a reseller of BrightCart products. Who should we contact for a partnership? Thanks.,general,medium
+T1053,Charged for BrightCart Plus that I never joined,"Hi, my card was charged Rs. 499 for a BrightCart Plus renewal. I never subscribed to Plus. Please cancel it and refund the amount. I have waited 6 days with no result.",billing,high
+T1939,Need express delivery for mechanical keyboard,I need mechanical keyboard in 2 days. Is express delivery available for pincode 411001? Order BC-31356. Can you help with this?,shipping,medium
+T1805,Need to merge two BrightCart accounts,I have two accounts with different emails and want to merge my orders into one. Is that possible? Kindly look into this.,account,low
+T1129,Cash on delivery handling fee question,Why was I charged Rs. 25 handling fee on order BC-92345? The order was Rs. 499. Please explain the fee. Waiting for your reply.,billing,low
+T2051,Order BC-19664 is late by 6 days,"Hello, my order BC-19664 for power bank was supposed to arrive 6 days ago. The tracking has not moved. Please tell me where it is. I need a quick solution.",shipping,high
+T2576,Partnership or reseller enquiry,Our shop wants to become a reseller of BrightCart products. Who should we contact for a partnership?,general,medium
+T1069,Cash on delivery handling fee question,"Why was I charged Rs. 25 handling fee on order BC-31632? The order was Rs. 1,299. Please explain the fee. I only want to know how this works.",billing,low
+T1080,EMI interest amount looks wrong,"The EMI plan for smart bulb in order BC-78386 shows interest of Rs. 2,499. The bank advertises a lower rate. Please check the EMI breakup. Please check and let me know.",billing,medium
+T1830,Courier needs my new phone number for delivery,The courier cannot reach me on the old number for order BC-79945. Please share my new contact number with the delivery team. Please check and let me know.,shipping,medium
+T2543,Does laptop stand come with a carry pouch?,"Hello, i am planning to buy laptop stand. Does the box include a carry pouch and a charging cable? Please reply soon. Thanks, no rush.",general,low
+T1652,Password reset link expired before I could use it,I requested a password reset but the link expired before I could open it. Please send a fresh reset link to my email. Please look into this.,account,medium
+T1386,Live chat window does not open on the website,"Hi, the chat icon on the website opens an empty grey window and never loads the chat. I tried two browsers. Waiting for your reply. I only want to know how this works.",technical,low
+T1139,Refund of cancelled order payment not received,"I cancelled order BC-14288 before it shipped and was told the payment of Rs. 3,999 would return in 3 days. Nothing has come after 3 days.",billing,high
+T2147,Item missing from package,Order BC-67002 was delivered today but action camera is missing from the box. Please send it or refund the amount. Kindly look into this.,returns,urgent
+T2320,Received a used item instead of a new one,The fitness band in order BC-33567 has fingerprints and a used screen guard. I paid for a new item. Please replace or refund it.,returns,high
+T2277,Replacement not shipped yet,"Hello support, you approved a replacement for robot vacuum from order BC-54749 4 days ago, but no new parcel has shipped. Please check and let me know.",returns,medium
+T2526,What is the difference between the standard and pro model?,I want to know the difference between the standard and pro version of smart watch before ordering.,general,low
+T1090,Request for refund of duplicate payment,"By mistake I paid twice for order BC-16734 and both payments of Rs. 8,999 went through. Please refund the duplicate payment quickly. It has been 2 days and it is still not fixed.",billing,high
+T2330,Return window expiring tomorrow,I received laptop stand from order BC-56890 and I need to return it before the window closes tomorrow. Please guide me fast.,returns,urgent
+T2618,"Gift card expired, can it be reissued?","My BrightCart gift card expired last month with Rs. 500 unused. Can the amount be reissued? No hurry, just asking.",general,low
+T1824,Please deliver to a different address before dispatch,Order BC-95951 is not shipped yet. I moved to a new flat. Can you send it to my new address instead?,shipping,high
+T2372,Request for donation for a college event,"Dear support team, we are organising a college tech event and would like BrightCart to sponsor a prize. How do we apply? Please reply soon. Just want to know before I order.",general,low
+T1269,Wallet top-up not added,"I added Rs. 8,999 to my BrightCart wallet using UPI. The money was debited from my bank but my wallet balance is still the same. I already contacted you 2 days ago and nothing happened.",billing,high
+T1034,Coupon code not applying on smart bulb,"Hi team, i tried to apply coupon SAVE10 on smart bulb worth Rs. 3,999 but it says invalid. The offer is still active. Please help. Just want to know before I order.",billing,low
+T1421,BrightCart app crashes on opening,The app closes right after I open it on my phone. I am on the latest version. Order BC-10167 is pending. Please help me urgently.,technical,high
+T1687,Remove old phone number from my account,My old number is still listed as the contact number. Please help me remove it and keep only the new one. Please check and reply.,account,medium
+T2366,Partnership or reseller enquiry,Our shop wants to become a reseller of BrightCart products. Who should we contact for a partnership? Kindly look into this. Please look into this.,general,medium
+T2527,Affiliate program details,Do you have an affiliate or influencer program? How does commission work?,general,low
+T1561,OTP goes to my old phone number,"Hello support, my login OTP still goes to my old phone number which I lost. I cannot log in to change it. Please help urgently. I already contacted you 6 days ago and nothing happened.",account,high
+T2541,Wholesale pricing for 10 units,"Hey, we want to buy 10 units of laptop stand for our office. Is there a discount for bulk orders? Please check and reply.",general,medium
+T1192,Wrong amount charged for order BC-22021,"The order total was Rs. 8,999 but my card was charged more. Please check the bill and refund the difference. I need a quick solution.",billing,high
+T1863,Order shipped to my old address after I moved,"Hi team, i updated my address but order BC-46943 was still sent to my old flat. Please redirect it to my new address.",shipping,high
+T2443,Price dropped after my order,I bought bluetooth speaker for Rs. 499 yesterday in order BC-32871 and today the price is lower. Can I get the price difference? Please reply soon. Please look into this.,general,medium
+T1724,Someone placed an order on my account,"I see an order of Rs. 3,999 for fitness band in my account that I did not place. Please cancel it and secure my account now. Please reply soon.",account,urgent
+T1828,"Shipping to two addresses, can I split my order",My order BC-31135 has laptop stand and a phone case. Can you ship them to two different addresses? Just want to know before I order.,shipping,low
+T2373,Can I pre-order an upcoming product?,"Hi, is it possible to pre-order the new smart watch before its launch date?",general,low
+T1711,OTP goes to my old phone number,My login OTP still goes to my old phone number which I lost. I cannot log in to change it. Please help urgently. I already contacted you 10 days ago and nothing happened.,account,high
+T1267,Payment page shows wrong total at checkout,"Dear support team, the cart total is Rs. 1,999 but the payment page asks for a higher amount. Order BC-71712. Please check the final price before I pay.",billing,medium
+T2296,Exchange for a different model,I ordered wireless earbuds from BC-51486 but I want to exchange it for another model. Is exchange possible? Please check and let me know.,returns,medium
+T1268,Card charged in a foreign currency,My card statement shows the charge for order BC-78879 in USD instead of rupees. Why was I charged in another currency? Please help. Please check and reply.,billing,medium
+T1666,How do I delete my BrightCart account,I want to close and delete my account. Please tell me how to do it and what happens to my data. I only want to know how this works.,account,low
+T2517,Do you offer a student discount?,I am a college student. Does BrightCart give any student discount or education pricing?,general,low
+T2516,Partnership or reseller enquiry,Our shop wants to become a reseller of BrightCart products. Who should we contact for a partnership? Please look into this.,general,medium
+T1415,App shows old order status even after refresh,The app still shows my order BC-95089 as Processing even after I refresh. The website shows the correct status.,technical,low
+T1346,Smart watch shows wrong time and step count,"The time on my laptop stand is off by 3 hours and the step count jumps to 40,000 even when I sit all day. Please check and reply.",technical,medium
+T1855,Courier asked for OTP at delivery but I did not get it,"The delivery person says he needs an OTP to hand over order BC-72851, but I never received any OTP message.",shipping,medium
+T1377,Robot vacuum keeps spinning in one place,My action camera keeps turning in the same spot and does not clean the room. It also beeps three times and stops. Kindly look into this. Please resolve this soon.,technical,high
+T1280,Cannot upload photo for return request,"When I try to upload a photo for my return on order BC-40692, the upload fails again and again. Please help. Can you help with this?",technical,medium
+T1389,Device app says device offline even when connected,"The BrightCart app says my wireless earbuds is offline, but it is connected to Wi-Fi and works from its own buttons. Please look into this.",technical,medium
+T1282,Checkout page shows error when I select wallet balance,"When I choose wallet balance at checkout for order BC-92050, the page shows error E-207 and the payment does not go through.",technical,medium
+T2395,Is phone charger compatible with iPhone?,"Before I buy phone charger, can you confirm it works with iPhone 15 and the latest iOS? I only want to know how this works.",general,low
+T1745,Need to merge two BrightCart accounts,I have two accounts with different emails and want to merge my orders into one. Is that possible? Just want to know before I order.,account,low
+T1822,Can I pick up from store?,"Hi, is there a shop or pickup point near Pune where I can pick up order BC-64596? Whenever you get time.",shipping,low
+T1204,Money left my account but the order was not placed,"Hello, i paid Rs. 1,999 for wireless earbuds on the app. The money was deducted from my account, but the cart still shows the item and no order exists.",billing,high
+T1699,How to enable two step verification,Please tell me how to enable two step verification in Account Settings for better security. Just curious and planning to buy.,account,low
+T1152,Charged twice for mechanical keyboard,I paid Rs. 799 with my card for mechanical keyboard and the amount was deducted two times. Order BC-62262. Please help urgently. I need this fixed right away.,billing,urgent
+T1917,Need delivery by Saturday for a birthday gift,Order BC-83207 is a birthday gift for Saturday. Can you make sure it arrives before Saturday evening? Thanks. Kindly look into this request.,shipping,medium
+T1894,Tracking number not working on courier site,The courier tracking number for order BC-71249 shows no record on their website. Please share the correct tracking number. Please help. Please check and reply.,shipping,medium
+T1009,Cash on delivery handling fee question,"Why was I charged Rs. 25 handling fee on order BC-80010? The order was Rs. 1,999. Please explain the fee. Please help. No pressure, just a question.",billing,low
+T1615,Change my name after marriage on my account,"Hello, my surname changed after marriage. How do I update the name on my account and on future invoices? Kindly look into this. Whenever you get time.",account,low
+T2425,Is phone charger compatible with iPhone?,"Before I buy phone charger, can you confirm it works with iPhone 15 and the latest iOS? Just curious and planning to buy.",general,low
+T1981,Do you deliver on Sundays?,"Hello support, my order BC-95033 is scheduled for Sunday. Do your delivery partners work on Sundays? Thanks. Just curious and planning to buy.",shipping,low
+T1360,Tracking link in email opens an error page,"Hello, the Track Order link in the email for order BC-78084 opens an error page. Please fix the tracking link.",technical,medium
+T1541,Cannot reset my password,I clicked Forgot Password but the reset link does not work and it expires quickly. Please help me get back into my account. I need a quick solution.,account,high
+T2339,Can I return a product after 7 days?,"I was travelling and missed the return window for smart bulb from order BC-74662. Can I still return it after 8 days? No hurry, just asking.",returns,low
+T1007,Wallet cashback not received,"Hey, i was promised 5% wallet cashback on order BC-20458 of Rs. 799. It has been 5 days and the cashback is missing. Can you help with this?",billing,medium
+T1408,Power bank is not charging my phone,My laptop stand shows four lights but it does not charge my phone at all. I tried two different cables. Can you help with this?,technical,medium
+T1012,Wrong amount charged for order BC-86484,"The order total was Rs. 3,999 but my card was charged more. Please check the bill and refund the difference. Please reply soon. It has been 3 days and it is still not fixed.",billing,high
+T1466,Smart watch shows wrong time and step count,"The time on my bluetooth speaker is off by 3 hours and the step count jumps to 40,000 even when I sit all day.",technical,medium
+T1769,Email verification link expired,The verification link you sent to my email has expired. Please send a new link so I can verify my account.,account,medium
+T1790,Profile name is wrong,My name is spelled wrong in my profile. How can I correct it? Order BC-95426. Whenever you get time.,account,low
+T1646,Unable to add a new delivery address,The Add Address button in my account is greyed out and my new flat address is not saved. Please help me update it. Can you help with this?,account,medium
+T2198,Cable missing from the box,Order BC-27474 arrived without the charging cable that should be in the tablet cover box. Please send the missing accessory. Please look into this.,returns,medium
+T2118,Personal care item return rejected,"Hey, my return for order BC-59171 was rejected saying personal care items cannot be returned. The item is defective. Please help. Please check and reply.",returns,medium
+T1932,Wrong delivery address on order BC-74616,"Hi team, i noticed my order BC-74616 has an old address. Please change the address to my current one before it ships. I have waited 2 days with no result.",shipping,high
+T2520,Press enquiry about BrightCart,I am a journalist and want to write about BrightCart. Who is the right person to talk to?,general,low
+T2340,Return pickup address needs to be changed,The pickup for my return of order BC-11362 is scheduled at my old address. Can I change it to my current address? Please look into this.,returns,medium
+T2069,Package is stuck at the local hub,"Dear support team, tracking shows my parcel for order BC-81188 at the local hub for 10 days. Please contact the courier. Kindly look into this.",shipping,medium
+T2506,Want to cancel BrightCart Plus,"Hey, i want to cancel my BrightCart Plus auto-renewal. Please tell me the steps. Please reply soon. Just want to know before I order.",general,low
+T1997,Order still not dispatched,I placed order BC-89391 for bluetooth speaker two days ago and it still shows Processing. When will it ship? Please check and reply.,shipping,medium
+T2034,Please deliver to a different address before dispatch,"Hello, order BC-42821 is not shipped yet. I moved to a new flat. Can you send it to my new address instead?",shipping,high
+T1808,Username change request,I want to change my BrightCart username from my old nickname to my real name. How can I do that? Whenever you get time.,account,low
+T1935,Change delivery date for BC-87376,"Hi, can I change the delivery date of order BC-87376 to next week? I will be out of town. Thanks, no rush.",shipping,low
+T1265,Coupon works on website but not in app,Promo code WELCOME50 works on the website but the app says coupon not valid for action camera worth Rs. 799. Please help me use it. Please help. Whenever you get time.,billing,low
+T1337,Error code E-503 on checkout,I get error code E-503 every time I try to place order BC-90541. Please tell me how to fix it. Please check and reply.,technical,medium
+T2098,Refund amount is less than I paid,I paid Rs. 799 for order BC-54186 but the refund credited to my account is lower. Please check the refund amount. Thanks.,returns,high
+T2070,Courier needs my new phone number for delivery,The courier cannot reach me on the old number for order BC-86015. Please share my new contact number with the delivery team.,shipping,medium
+T2327,Item missing from package,Order BC-65540 was delivered today but phone charger is missing from the box. Please send it or refund the amount. Please resolve this urgently.,returns,urgent
+T2242,Returned item not picked up again,The pickup person did not arrive on the scheduled day for order BC-94473 return. Please reschedule the pickup.,returns,medium
+T2218,Refund amount is less than I paid,"Hello, i paid Rs. 3,999 for order BC-16832 but the refund credited to my account is lower. Please check the refund amount. I have waited 3 days with no result.",returns,high
+T1988,How long does standard delivery take to Bangalore?,"I want to order robot vacuum to Bangalore. How many days does standard delivery take to pincode 560001? No hurry, just asking.",shipping,low
+T1224,Two payments for one order on UPI,"My UPI app shows two successful payments of Rs. 2,499 for the same order BC-47230. Please refund one payment. The issue is still pending and blocking me.",billing,high
+T2201,I want to return tablet cover,I received tablet cover from order BC-94275 and it does not match the description. I want to return it within the 7 day window. Please look into this.,returns,medium
+T2312,Return label not received in email,"I started a return for order BC-26558 and the app says label sent, but no return label email has arrived.",returns,medium
+T2434,How do I apply for a job at BrightCart?,"Hey, i saw an opening on your careers page. Where should I send my resume? Thanks, no rush.",general,low
+T2533,Price dropped after my order,"I bought wireless earbuds for Rs. 3,999 yesterday in order BC-23616 and today the price is lower. Can I get the price difference?",general,medium
+T2331,Wrong color delivered,"Hello, i ordered a black wireless earbuds in order BC-26030 but got blue. I want the correct color or a refund. Waiting for your reply.",returns,medium
+T1172,Invoice shows extra delivery fee,"Hello support, order BC-40968 shows free delivery on the product page, but the invoice adds a delivery fee of Rs. 99. Please remove the extra charge. Please check and let me know.",billing,medium
+T2325,How do I start a return?,"I want to return fitness band from order BC-35304. What is the process and how many days do I have? Thanks, no rush.",returns,low
+T2582,Request for donation for a college event,"Hello, we are organising a college tech event and would like BrightCart to sponsor a prize. How do we apply?",general,low
+T1451,BrightCart app crashes on opening,The app closes right after I open it on my phone. I am on the latest version. Order BC-31432 is pending. Please help me urgently. Please help.,technical,high
+T1927,Courier left the parcel at the gate without calling,"The courier left my parcel for order BC-71352 at the gate and did not call me. Luckily I found it, but please instruct them. Can you help with this?",shipping,medium
+T2479,Gift card balance check,"How can I check the balance of my BrightCart gift card? Thanks, no rush.",general,low
+T1728,"Account hacked, please block it",Someone logged into my account and changed my address. Please block my account immediately. Please resolve this urgently.,account,urgent
+T1993,Package delivered to wrong house,"Hello support, tracking says order BC-58409 was delivered but I never got it. The photo shows another house. Please help urgently. Thanks. This is an emergency for me.",shipping,urgent
+T1475,App shows old order status even after refresh,The app still shows my order BC-87292 as Processing even after I refresh. The website shows the correct status. I only want to know how this works.,technical,low
+T2215,Return approved but pickup person has not come,My return for order BC-21919 was approved 5 days ago. No one has come to collect the parcel yet. Please schedule the pickup.,returns,high
+T1300,Tracking link in email opens an error page,The Track Order link in the email for order BC-20357 opens an error page. Please fix the tracking link. Please look into this.,technical,medium
+T2404,How do I apply for a job at BrightCart?,"Hey, i saw an opening on your careers page. Where should I send my resume? Waiting for your reply. No pressure, just a question.",general,low
+T1339,App is very slow after update,"Hi team, after the latest update the BrightCart app is very slow and freezes on the orders page. Please fix this soon. Please reply soon. No pressure, just a question.",technical,low
+T2572,Feedback about support experience,I want to share feedback about your support team. Where can I send it? Just curious and planning to buy.,general,low
+T2480,Do you sell in stores?,Do you have any physical stores in Mumbai? I want to see bluetooth speaker before buying.,general,low
+T2250,Return pickup address needs to be changed,The pickup for my return of order BC-47618 is scheduled at my old address. Can I change it to my current address?,returns,medium
+T2464,How do I apply for a job at BrightCart?,I saw an opening on your careers page. Where should I send my resume? I only want to know how this works.,general,low
+T1708,Saved addresses show someone else's address,My saved addresses list has a house in another city that I never added. Please remove it and secure my login.,account,urgent
+T2503,Price dropped after my order,"I bought fitness band for Rs. 3,999 yesterday in order BC-94255 and today the price is lower. Can I get the price difference? Please check and reply.",general,medium
+T2011,Do you deliver on Sundays?,My order BC-63313 is scheduled for Sunday. Do your delivery partners work on Sundays? Thanks. Whenever you get time.,shipping,low
+T1240,Request for refund of duplicate payment,"By mistake I paid twice for order BC-89463 and both payments of Rs. 1,299 went through. Please refund the duplicate payment quickly. Kindly look into this.",billing,high
+T2040,Courier needs my new phone number for delivery,The courier cannot reach me on the old number for order BC-91163. Please share my new contact number with the delivery team. Can you help with this?,shipping,medium
+T1054,Money left my account but the order was not placed,"I paid Rs. 2,499 for phone charger on the app. The money was deducted from my account, but the cart still shows the item and no order exists. Thanks in advance. I need a quick solution.",billing,high
+T1299,Device app says device offline even when connected,"Hello support, the BrightCart app says my smart watch is offline, but it is connected to Wi-Fi and works from its own buttons. Waiting for your reply. Please check and let me know.",technical,medium
+T2454,How do I earn reward points?,Please explain how reward points work on BrightCart and how I can redeem them. Whenever you get time.,general,low
+T2523,Can I pre-order an upcoming product?,"Is it possible to pre-order the new tablet cover before its launch date? Thanks, no rush.",general,low
+T1578,"Account hacked, please block it",Someone logged into my account and changed my address. Please block my account immediately. This is an emergency for me.,account,urgent
+T2578,When will power bank be back in stock?,The power bank page says out of stock. When will it be available again? Thanks in advance.,general,low
+T1104,Two payments for one order on UPI,"Hello, my UPI app shows two successful payments of Rs. 8,999 for the same order BC-82102. Please refund one payment. Kindly look into this.",billing,high
+T1378,Power bank is not charging my phone,My action camera shows four lights but it does not charge my phone at all. I tried two different cables. Kindly look into this request.,technical,medium
+T1566,"Cannot set up two-factor authentication, QR code invalid",The QR code shown in Account Settings for two-factor authentication is not accepted by my authenticator app.,account,medium
+T1792,Login with new phone,I switched to a new phone and now I cannot log in because the OTP goes to my old number. Please help.,account,medium
+T2553,Can I pre-order an upcoming product?,"Is it possible to pre-order the new smart watch before its launch date? No hurry, just asking.",general,low
+T1555,Change my name after marriage on my account,My surname changed after marriage. How do I update the name on my account and on future invoices? Just curious and planning to buy.,account,low
+T1512,Website not loading on my browser,The product page for smart bulb stays blank and does not load. I tried Chrome and Edge. Please fix it. Kindly look into this request.,technical,medium
+T1892,"Delivery attempt failed, what next?",The courier says a delivery was attempted for order BC-49309 but no one was home. How do I reschedule the delivery? Please reply soon. Kindly look into this request.,shipping,medium
+T1826,Order marked delivered but nothing arrived,"Hi team, the tracking for order BC-47767 says delivered yesterday, but no parcel came to my house and there is no photo missing. This cannot wait, please fix it now.",shipping,urgent
+T1370,Cannot upload photo for return request,"When I try to upload a photo for my return on order BC-32645, the upload fails again and again. Please help. Please help. Please look into this.",technical,medium
+T1216,EMI not showing at payment page,"Dear support team, i want to pay Rs. 8,999 for action camera using credit card EMI but EMI options are not showing. Please check. Thanks.",billing,medium
+T2188,Refund amount is less than I paid,"I paid Rs. 5,499 for order BC-82308 but the refund credited to my account is lower. Please check the refund amount. Thanks. I have waited 5 days with no result.",returns,high
+T1212,Charged twice for bluetooth speaker,"Hi team, i paid Rs. 8,999 with my card for bluetooth speaker and the amount was deducted two times. Order BC-14081. Please help urgently. I need help right now.",billing,urgent
+T1362,Website not loading on my browser,The product page for bluetooth speaker stays blank and does not load. I tried Chrome and Edge. Please fix it. Please check and reply.,technical,medium
+T2514,How do I earn reward points?,"Hi team, please explain how reward points work on BrightCart and how I can redeem them.",general,low
+T1839,Order shows delivered before the delivery date,"The tracking for order BC-64474 says delivered, but the delivery date is tomorrow and I have not received anything. Please check and let me know.",shipping,medium
+T1690,"Account deactivated by mistake, please reactivate","Hey, my account was deactivated by mistake after a failed login. Please reactivate it so I can see my orders.",account,high
+T2429,Do you offer gift wrapping?,Can I add gift wrapping and a message card to an order of laptop stand? Whenever you get time.,general,low
+T1285,Bluetooth speaker disconnects every few minutes,My mechanical keyboard connects to my phone and then disconnects after two minutes. I already reset it once. Can you help with this?,technical,medium
+T1889,Package is stuck at the local hub,"Hello, tracking shows my parcel for order BC-93288 at the local hub for 4 days. Please contact the courier. Please check and reply.",shipping,medium
+T1971,Delivery person did not come,I waited all day but no one came for delivery of order BC-30582. Tracking says out for delivery since morning.,shipping,medium
+T1324,Checkout button does nothing when clicked,On the checkout page the Place Order button does nothing when I tap it. No error and no order is created. My order is still stuck and not moving.,technical,high
+T1465,Bluetooth speaker disconnects every few minutes,"Hey, my robot vacuum connects to my phone and then disconnects after two minutes. I already reset it once. Please look into this.",technical,medium
+T2170,Received a used item instead of a new one,The robot vacuum in order BC-25997 has fingerprints and a used screen guard. I paid for a new item. Please replace or refund it. Please resolve this soon.,returns,high
+T1006,EMI not showing at payment page,"I want to pay Rs. 3,999 for phone charger using credit card EMI but EMI options are not showing. Please check. Please help.",billing,medium
+T1969,Need express delivery for robot vacuum,I need robot vacuum in 2 days. Is express delivery available for pincode 411001? Order BC-16608.,shipping,medium
+T1659,"Email has a typo, cannot verify account","Hi, i signed up with an email address that has a spelling mistake. The verification email never reaches me. Please correct my email. Please check and let me know.",account,medium
+T1112,Invoice shows extra delivery fee,"Dear support team, order BC-68529 shows free delivery on the product page, but the invoice adds a delivery fee of Rs. 99. Please remove the extra charge. Can you help with this?",billing,medium
+T1221,Amount debited but order not created,I paid Rs. 799 for phone charger via net banking. Money was debited but no order was created. It has been 3 days. Please refund. I already contacted you 3 days ago and nothing happened.,billing,high
+T1093,Payment failed but money deducted,"Hi team, my UPI payment of Rs. 799 failed on the checkout page but money left my account. Order BC-89905. When will I get the refund? I have waited 10 days with no result.",billing,high
+T2322,Return pickup not scheduled,I raised a return for smart watch from order BC-43357 6 days ago but the pickup has not been scheduled. Please help.,returns,high
+T1283,App does not open on my Android phone after update,"After installing the new BrightCart update on my Android phone, the app stops responding at the splash screen and closes. Kindly look into this. I already contacted you 7 days ago and nothing happened.",technical,high
+T1719,"Email has a typo, cannot verify account",I signed up with an email address that has a spelling mistake. The verification email never reaches me. Please correct my email. Please look into this.,account,medium
+T1018,Cashback not credited to wallet,"Hello, the offer said 5% cashback to wallet on order BC-79514, but my wallet still shows the old balance after 5 days.",billing,medium
+T1888,"Shipping to two addresses, can I split my order","My order BC-54035 has robot vacuum and a phone case. Can you ship them to two different addresses? Thanks, no rush.",shipping,low
+T1994,Shipping charges too high,"Hi team, i was charged Rs. 99 delivery fee for order BC-59081 of Rs. 2,499. I am a Plus member and delivery should be free. Kindly look into this. Can you help with this?",shipping,medium
+T1380,Website shows 404 page for my order history,"When I click My Orders on the website, it opens a 404 not found page. I cannot see order BC-39937. Please check and let me know.",technical,medium
+T2146,Exchange for a different model,"Dear support team, i ordered robot vacuum from BC-25162 but I want to exchange it for another model. Is exchange possible? Please look into this.",returns,medium
+T2138,Cable missing from the box,Order BC-23130 arrived without the charging cable that should be in the wireless earbuds box. Please send the missing accessory.,returns,medium
+T1110,EMI interest amount looks wrong,"The EMI plan for fitness band in order BC-19150 shows interest of Rs. 5,499. The bank advertises a lower rate. Please check the EMI breakup.",billing,medium
+T1510,Tracking link in email opens an error page,The Track Order link in the email for order BC-56168 opens an error page. Please fix the tracking link. Kindly look into this request.,technical,medium
+T2182,Returned item not picked up again,The pickup person did not arrive on the scheduled day for order BC-58777 return. Please reschedule the pickup. Kindly look into this. Kindly look into this request.,returns,medium
+T2061,Delivery person did not come,I waited all day but no one came for delivery of order BC-74853. Tracking says out for delivery since morning. Please look into this.,shipping,medium
+T1870,Need to delay delivery by one week,I will be travelling. Can you hold order BC-61748 and deliver it after 7 days? Whenever you get time.,shipping,low
+T1772,Password reset link expired before I could use it,I requested a password reset but the link expired before I could open it. Please send a fresh reset link to my email. Can you help with this?,account,medium
+T1119,Wallet top-up not added,I added Rs. 799 to my BrightCart wallet using UPI. The money was debited from my bank but my wallet balance is still the same.,billing,high
+T1677,How do I log out from all devices?,"Hey, i used a friend's laptop to shop and forgot to log out. How can I sign out of my BrightCart account on all devices?",account,low
+T2024,Shipping charges too high,"Hi, i was charged Rs. 99 delivery fee for order BC-38986 of Rs. 8,999. I am a Plus member and delivery should be free.",shipping,medium
+T1908,Courier says address incomplete,The courier called and said my address for order BC-43493 is incomplete. How do I update it? Thanks.,shipping,high
+T1091,Double charged on my card for order BC-29887,"Hi, my bank statement shows two charges of Rs. 2,499 for order BC-29887. Please check and refund the extra amount. Kindly look into this. This problem is still not resolved.",billing,high
+T1759,How to enable two step verification,Please tell me how to enable two step verification in Account Settings for better security. Just curious and planning to buy.,account,low
+T1284,Screen goes white when I open a product on Safari,On Safari the product page for laptop stand turns fully white and nothing loads. It works in other browsers. Please reply soon.,technical,medium
+T1025,Coupon works on website but not in app,"Hey, promo code WELCOME50 works on the website but the app says coupon not valid for robot vacuum worth Rs. 5,499. Please help me use it. Thanks, no rush.",billing,low
+T2122,Returned item not picked up again,The pickup person did not arrive on the scheduled day for order BC-55688 return. Please reschedule the pickup. Please check and let me know.,returns,medium
