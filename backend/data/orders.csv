@@ -1,0 +1,7 @@
+order_id,customer_email,customer_name,status,items,total,placed_at,shipped_at,delivered_at
+BC-1001,asha.rao@example.com,Asha Rao,delivered,"Wireless Mouse x1, USB-C Cable x2",34.97,2026-12-01,2026-12-02,2026-12-05
+BC-1002,liam.chen@example.com,Liam Chen,shipped,Bluetooth Headphones x1,59.99,2026-12-10,2026-12-11,
+BC-1003,maria.silva@example.com,Maria Silva,paid,Smart Watch x1,129.00,2026-12-15,,
+BC-1004,noah.patel@example.com,Noah Patel,delivered,"Portable Charger x1, Phone Case x1",42.50,2026-12-03,2026-12-04,2026-12-08
+BC-1005,emma.wilson@example.com,Emma Wilson,returned,Keyboard x1,49.99,2026-11-25,2026-11-26,2026-11-29
+BC-1006,olivia.brown@example.com,Olivia Brown,cancelled,Tablet Stand x1,24.00,2026-12-09,,
