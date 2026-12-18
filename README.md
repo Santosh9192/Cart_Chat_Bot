@@ -15,9 +15,9 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-141_backend_%C2%B7_51_frontend-2EA043)
 
-<img src="screenshots/overview.png" alt="BrightCart Overview page" width="92%">
+<img src="screenshots/public-support.png" alt="BrightCart Customer Support form" width="80%">
 
-*Overview page: totals, the needs-a-human queue, admin escalations, and recent tickets.*
+*Customer support form: a customer sends a query without a login.*
 
 </div>
 
@@ -64,28 +64,73 @@
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%"><img src="screenshots/agent-dashboard.png" alt="Agent Dashboard"><br><b>Agent Dashboard</b> - ticket list with search, status filters and paging. Ticket detail shows the AI draft, verified order facts, model prediction with correction controls, approve / escalate / close actions, and cited policy sources.</td>
-    <td width="50%"><img src="screenshots/analytics.png" alt="Analytics"><br><b>Analytics</b> - totals, auto-reply rate, approval rate, edit rate, correction accuracy, and charts by status, category, priority, escalation reason, and last 7 days.</td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/new-ticket.png" alt="New Ticket"><br><b>New Ticket</b> - submit a ticket with optional customer details. The result shows category, priority, draft reply, and sources.</td>
-    <td><img src="screenshots/ask-docs.png" alt="Ask the Docs"><br><b>Ask the Docs</b> - ask a policy question directly. The answer uses the retrieved policy text and lists its sources with match scores.</td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/orders.png" alt="Orders"><br><b>Orders</b> (admin) - upload an order CSV in replace or merge mode, search orders, export, or delete a record. Customer verification uses this list.</td>
-    <td><img src="screenshots/documents.png" alt="Documents"><br><b>Documents</b> (admin) - upload <code>.md</code> or <code>.pdf</code> policy files, see chunks per file and index size, delete a file, or rebuild the search index.</td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/audit.png" alt="Audit"><br><b>Audit</b> (admin) - the latest 100 important actions: ticket create, approve, escalate, correct, assign, close, plus order and document changes and background AI processing.</td>
-    <td><img src="screenshots/users.png" alt="Users"><br><b>Users</b> (admin) - add agents and admins, reset passwords, activate or deactivate accounts.</td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/login.png" alt="Login"><br><b>Login</b> - agent sign-in page. A link opens the public customer support form.</td>
-    <td><img src="screenshots/overview.png" alt="Overview"><br><b>Overview</b> - totals, needs-a-human queue, recent tickets, and (for admins) the escalated-to-admin queue.</td>
-  </tr>
-</table>
+These screenshots follow the app flow: first the customer query form, then login, then the dashboard and each page in turn.
+
+### 1. Customer Support Form (public)
+
+<img src="screenshots/public-support.png" alt="Customer Support Form">
+
+**Customer Support Form** - customers send a query without a login. They add an email, an optional order number, a subject, and a message.
+
+### 2. Login
+
+<img src="screenshots/login.png" alt="Login">
+
+**Login** - agent sign-in page. A link opens the public customer support form.
+
+### 3. Overview (dashboard)
+
+<img src="screenshots/overview.png" alt="Overview">
+
+**Overview** - totals, needs-a-human queue, recent tickets, and (for admins) the escalated-to-admin queue.
+
+### 4. New Ticket
+
+<img src="screenshots/new-ticket.png" alt="New Ticket">
+
+**New Ticket** - submit a ticket with optional customer details. The result shows category, priority, draft reply, and sources.
+
+### 5. Agent Dashboard
+
+<img src="screenshots/agent-dashboard.png" alt="Agent Dashboard">
+
+**Agent Dashboard** - ticket list with search, status filters and paging. Ticket detail shows the AI draft, verified order facts, model prediction with correction controls, approve / escalate / close actions, and cited policy sources.
+
+### 6. Analytics
+
+<img src="screenshots/analytics.png" alt="Analytics">
+
+**Analytics** - totals, auto-reply rate, approval rate, edit rate, correction accuracy, and charts by status, category, priority, escalation reason, and last 7 days.
+
+### 7. Ask the Docs
+
+<img src="screenshots/ask-docs.png" alt="Ask the Docs">
+
+**Ask the Docs** - ask a policy question directly. The answer uses the retrieved policy text and lists its sources with match scores.
+
+### 8. Orders (admin)
+
+<img src="screenshots/orders.png" alt="Orders">
+
+**Orders** - upload an order CSV in replace or merge mode, search orders, export, or delete a record. Customer verification uses this list.
+
+### 9. Documents (admin)
+
+<img src="screenshots/documents.png" alt="Documents">
+
+**Documents** - upload `.md` or `.pdf` policy files, see chunks per file and index size, delete a file, or rebuild the search index.
+
+### 10. Audit (admin)
+
+<img src="screenshots/audit.png" alt="Audit">
+
+**Audit** - the latest 100 important actions: ticket create, approve, escalate, correct, assign, close, plus order and document changes and background AI processing.
+
+### 11. Users (admin)
+
+<img src="screenshots/users.png" alt="Users">
+
+**Users** - add agents and admins, reset passwords, activate or deactivate accounts.
 
 ---
 
