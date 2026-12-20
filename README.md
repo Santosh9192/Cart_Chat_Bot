@@ -29,6 +29,7 @@ A narrated walkthrough of the full app (4:32): customer form, login, AI ticket p
 <video src="demo_output/BrightCart_Demo.mp4" controls width="100%"></video>
 
 Watch or download the video: [demo_output/BrightCart_Demo.mp4](demo_output/BrightCart_Demo.mp4)
+Or watch the demo on Google Drive:[Demo video on Google Drive](https://drive.google.com/file/d/172qyLVzwjDfd3OKqi4qTQC38A74HCnN5/view?usp=drive_link)
 
 > Note: In the VS Code preview, the player above plays the video. On GitHub, click the link to open and play the MP4 file.
 
