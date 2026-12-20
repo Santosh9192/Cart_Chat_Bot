@@ -34,73 +34,78 @@ Watch or download the video: [demo_output/BrightCart_Demo.mp4](demo_output/Brigh
 
 ### Screenshots
 
-These screenshots follow the app flow: first the customer query form, then login, then the dashboard and each page in turn.
+These screenshots follow the app flow: first the customer query form, then login, then the dashboard and each page in turn. They are shown two in a row to save space.
 
-#### 1. Customer Support Form (public)
-
-<img src="screenshots/public-support.png" alt="Customer Support Form">
-
-**Customer Support Form** - customers send a query without a login. They add an email, an optional order number, a subject, and a message.
-
-#### 2. Login
-
-<img src="screenshots/login.png" alt="Login">
-
-**Login** - agent sign-in page. A link opens the public customer support form.
-
-#### 3. Overview (dashboard)
-
-<img src="screenshots/overview.png" alt="Overview">
-
-**Overview** - totals, needs-a-human queue, recent tickets, and (for admins) the escalated-to-admin queue.
-
-#### 4. New Ticket
-
-<img src="screenshots/new-ticket.png" alt="New Ticket">
-
-**New Ticket** - submit a ticket with optional customer details. The result shows category, priority, draft reply, and sources.
-
-#### 5. Agent Dashboard
-
-<img src="screenshots/agent-dashboard.png" alt="Agent Dashboard">
-
-**Agent Dashboard** - ticket list with search, status filters and paging. Ticket detail shows the AI draft, verified order facts, model prediction with correction controls, approve / escalate / close actions, and cited policy sources.
-
-#### 6. Analytics
-
-<img src="screenshots/analytics.png" alt="Analytics">
-
-**Analytics** - totals, auto-reply rate, approval rate, edit rate, correction accuracy, and charts by status, category, priority, escalation reason, and last 7 days.
-
-#### 7. Ask the Docs
-
-<img src="screenshots/ask-docs.png" alt="Ask the Docs">
-
-**Ask the Docs** - ask a policy question directly. The answer uses the retrieved policy text and lists its sources with match scores.
-
-#### 8. Orders (admin)
-
-<img src="screenshots/orders.png" alt="Orders">
-
-**Orders** - upload an order CSV in replace or merge mode, search orders, export, or delete a record. Customer verification uses this list.
-
-#### 9. Documents (admin)
-
-<img src="screenshots/documents.png" alt="Documents">
-
-**Documents** - upload `.md` or `.pdf` policy files, see chunks per file and index size, delete a file, or rebuild the search index.
-
-#### 10. Audit (admin)
-
-<img src="screenshots/audit.png" alt="Audit">
-
-**Audit** - the latest 100 important actions: ticket create, approve, escalate, correct, assign, close, plus order and document changes and background AI processing.
-
-#### 11. Users (admin)
-
-<img src="screenshots/users.png" alt="Users">
-
-**Users** - add agents and admins, reset passwords, activate or deactivate accounts.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/public-support.png" alt="Customer Support Form" width="100%">
+      <b>1. Customer Support Form (public)</b><br>
+      Customers send a query without a login. They add an email, an optional order number, a subject, and a message.
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/login.png" alt="Login" width="100%">
+      <b>2. Login</b><br>
+      Agent sign-in page. A link opens the public customer support form.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/overview.png" alt="Overview" width="100%">
+      <b>3. Overview (dashboard)</b><br>
+      Totals, needs-a-human queue, recent tickets, and (for admins) the escalated-to-admin queue.
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/new-ticket.png" alt="New Ticket" width="100%">
+      <b>4. New Ticket</b><br>
+      Submit a ticket with optional customer details. The result shows category, priority, draft reply, and sources.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/agent-dashboard.png" alt="Agent Dashboard" width="100%">
+      <b>5. Agent Dashboard</b><br>
+      Ticket list with search, status filters and paging. Ticket detail shows the AI draft, verified order facts, model prediction with correction controls, approve / escalate / close actions, and cited policy sources.
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/analytics.png" alt="Analytics" width="100%">
+      <b>6. Analytics</b><br>
+      Totals, auto-reply rate, approval rate, edit rate, correction accuracy, and charts by status, category, priority, escalation reason, and last 7 days.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/ask-docs.png" alt="Ask the Docs" width="100%">
+      <b>7. Ask the Docs</b><br>
+      Ask a policy question directly. The answer uses the retrieved policy text and lists its sources with match scores.
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/orders.png" alt="Orders" width="100%">
+      <b>8. Orders (admin)</b><br>
+      Upload an order CSV in replace or merge mode, search orders, export, or delete a record. Customer verification uses this list.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/documents.png" alt="Documents" width="100%">
+      <b>9. Documents (admin)</b><br>
+      Upload <code>.md</code> or <code>.pdf</code> policy files, see chunks per file and index size, delete a file, or rebuild the search index.
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/audit.png" alt="Audit" width="100%">
+      <b>10. Audit (admin)</b><br>
+      The latest 100 important actions: ticket create, approve, escalate, correct, assign, close, plus order and document changes and background AI processing.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/users.png" alt="Users" width="100%">
+      <b>11. Users (admin)</b><br>
+      Add agents and admins, reset passwords, activate or deactivate accounts.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 > **Live demo:** not hosted. Run the app locally with the steps below.
 
