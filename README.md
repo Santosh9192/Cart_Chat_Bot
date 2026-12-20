@@ -655,9 +655,9 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for the f
 
 ## Contact
 
-- GitHub: [@Santosh9192](https://github.com/Santosh9192)
+- GitHub: [https://github.com/Santosh9192](https://github.com/Santosh9192)
+- LinkedIn: [https://www.linkedin.com/in/santosh-babar-839767407](https://www.linkedin.com/in/santosh-babar-839767407)
 - Repository: [Cart_Chat_Bot](https://github.com/Santosh9192/Cart_Chat_Bot)
-- Local maintainer: [@rutikpatil1674](https://github.com/rutikpatil1674)
 
 For bugs and feature requests, open an issue on the repository.
 
